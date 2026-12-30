@@ -1,0 +1,62 @@
+{
+  "series": "星系列拾影",
+  "edition": "2027元旦版",
+  "count": 4,
+  "source_file": "doc_c4fe4f83d1c3_星系列2027元旦版 JSON.json",
+  "images": [
+    {
+      "id": "xinghe",
+      "name": "星河拾影",
+      "filename": "xinghe-shiying-newyear-2027.png",
+      "bytes": 3331901,
+      "sha256": "979b5699dda92b0b1ef4916bf8c53164dd7ea1bad4f62b2e6d5180d5fb6eead4"
+    },
+    {
+      "id": "xingyu",
+      "name": "星屿拾影",
+      "filename": "xingyu-shiying-newyear-2027.png",
+      "bytes": 3556093,
+      "sha256": "c17de12268e010db8f92d0ad230cc69e8114dcd86ea2dd28e96509ccc336b2eb"
+    },
+    {
+      "id": "xinglan",
+      "name": "星澜拾影",
+      "filename": "xinglan-shiying-newyear-2027.png",
+      "bytes": 3973650,
+      "sha256": "8245acc1e8cea0b4aed823a29f27a4c6af3346025913c9306bb0b44828f5e64a"
+    },
+    {
+      "id": "xingye",
+      "name": "星野拾影",
+      "filename": "xingye-shiying-newyear-2027.png",
+      "bytes": 4165836,
+      "sha256": "9128b9cfc4c3d77389c53c7f56215288e0301cffda7234f5b2d048785b30831f"
+    }
+  ],
+  "parts": [
+    {
+      "id": "xinghe",
+      "filename": "parts/01-xinghe.json",
+      "bytes": 4442797,
+      "sha256": "79df102ba1abd710f8857e31a4839d68894700be94a2017948a82de5521feda8"
+    },
+    {
+      "id": "xingyu",
+      "filename": "parts/02-xingyu.json",
+      "bytes": 4741721,
+      "sha256": "00c3010a85b36baae54b738fe8425cfd7626132ead222bdc50b35a71088f07d4"
+    },
+    {
+      "id": "xinglan",
+      "filename": "parts/03-xinglan.json",
+      "bytes": 5298463,
+      "sha256": "4bfa59aaa53875d3eee2b7ca9d715c072b9aa74d5010c001a99193e4714c470a"
+    },
+    {
+      "id": "xingye",
+      "filename": "parts/04-xingye.json",
+      "bytes": 5554709,
+      "sha256": "d3e652f5c78eb7433a64b480cc98baa15cc79c26f7d8aa7dfa2093a57ebb37f4"
+    }
+  ]
+}
