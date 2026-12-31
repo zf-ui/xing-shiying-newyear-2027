@@ -1,6 +1,6 @@
 {
-  "name": "星系列拾影·2027元旦版",
-  "description": "星系列拾影图标库；图片单独托管，按 name 映射到 PNG 图片 URL。",
+  "name": "星系列拾影图标库",
+  "description": "星系列拾影图标。包含2027元旦版与平安夜版；同名作品以版本后缀区分。",
   "icons": [
     {
       "name": "星河拾影",
@@ -17,6 +17,22 @@
     {
       "name": "星野拾影",
       "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-newyear-2027@main/images/xingye-shiying-newyear-2027.png"
+    },
+    {
+      "name": "星河拾影（平安夜版）",
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-newyear-2027@main/images/christmas-eve-2026/xinghe-shiying-christmas-eve-2026.png"
+    },
+    {
+      "name": "星野拾影（平安夜版）",
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-newyear-2027@main/images/christmas-eve-2026/xingye-shiying-christmas-eve-2026.png"
+    },
+    {
+      "name": "星澜拾影（平安夜版）",
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-newyear-2027@main/images/christmas-eve-2026/xinglan-shiying-christmas-eve-2026.png"
+    },
+    {
+      "name": "星屿拾影（平安夜版）",
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-newyear-2027@main/images/christmas-eve-2026/xingyu-shiying-christmas-eve-2026.png"
     }
   ]
 }
